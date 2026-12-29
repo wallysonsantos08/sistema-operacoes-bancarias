@@ -1,0 +1,18 @@
+out/
+target/
+bin/
+
+### IntelliJ IDEA ###
+.idea/
+*.iml
+
+### Eclipse ###
+.classpath
+.project
+.settings/
+
+### VS Code ###
+.vscode/
+
+### Sistema operacional ###
+.DS_Store
